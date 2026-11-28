@@ -1,0 +1,29 @@
+SMART LIFE PLANNER — PYTHONANYWHERE QUICK DEPLOY
+
+1) Upload this ZIP to your PythonAnywhere home directory using the Files tab.
+2) Open a Bash console and run:
+
+   cd ~
+   unzip python-smart-life-planner.zip
+   cd python-smart-life-planner
+   python3.10 -m venv ~/.virtualenvs/smart-life-planner
+   ~/.virtualenvs/smart-life-planner/bin/pip install -r requirements.txt
+   python -c "import secrets; print(secrets.token_hex(32))"
+
+3) Web tab > Add a new web app > Manual configuration. Select the Python version matching your virtualenv.
+4) Set Source code to /home/YOUR_USERNAME/python-smart-life-planner.
+5) Set Virtualenv to /home/YOUR_USERNAME/.virtualenvs/smart-life-planner.
+6) Open the WSGI file, replace its contents with the following (replace username and secret):
+
+   import os, sys
+   project = "/home/YOUR_USERNAME/python-smart-life-planner"
+   if project not in sys.path: sys.path.insert(0, project)
+   os.environ["SMART_LIFE_SECRET_KEY"] = "PASTE_RANDOM_SECRET"
+   os.environ["SMART_LIFE_HTTPS"] = "1"
+   from app import app as application
+
+7) Optional static mapping: URL /static/ -> /home/YOUR_USERNAME/python-smart-life-planner/static/
+8) Click Reload, visit your PythonAnywhere URL, register a test account, test calculator, budget, expense, and PDF download.
+9) Check Web tab error log if a page fails. Do not share your SQLite file or secret key.
+
+PythonAnywhere requires its web-app/WSGI setup; uploading a ZIP alone does not publish the website. Full instructions and troubleshooting are in README.md.
