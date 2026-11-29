@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 760" width="980" height="760" role="img" aria-label="Budget Manager Activity Diagram">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+  </defs>
+
+  
+  <rect width="980" height="760" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+
+  
+  <text x="490" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a" text-anchor="middle">
+    Activity Diagram — Module 2: Monthly Budget Manager
+  </text>
+
+  
+  <circle cx="490" cy="80" r="14" fill="#0f172a" />
+
+  
+  <line x1="490" y1="94" x2="490" y2="122" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)" />
+  <rect x="280" y="124" width="420" height="46" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" />
+  <text x="490" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#1e3a8a" text-anchor="middle">
+    Sign In &amp; Select Target Month / Monthly Budget
+  </text>
+
+  
+  <line x1="490" y1="170" x2="490" y2="198" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)" />
+  <rect x="260" y="200" width="460" height="46" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" />
+  <text x="490" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#1e3a8a" text-anchor="middle">
+    Choose Starter Set (Home &amp; Kitchen / Personal Finance) or Custom Cats
+  </text>
+
+  
+  <line x1="490" y1="246" x2="490" y2="274" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)" />
+  <rect x="280" y="276" width="420" height="46" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8" />
+  <text x="490" y="304" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#14532d" text-anchor="middle">
+    Add, Edit, or Delete Expenses &amp; Category Allocations
+  </text>
+
+  
+  <line x1="490" y1="322" x2="490" y2="350" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)" />
+  <polygon points="490,352 570,390 490,428 410,390" fill="#fef3c7" stroke="#d97706" stroke-width="1.8" />
+  <text x="490" y="386" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#78350f" text-anchor="middle">
+    Valid &amp;
+  </text>
+  <text x="490" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#78350f" text-anchor="middle">
+    No Linked Exp?
+  </text>
+
+  
+  <line x1="570" y1="390" x2="655" y2="390" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arrow)" />
+  <text x="612" y="382" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#dc2626" text-anchor="middle">No</text>
+  <rect x="657" y="364" width="265" height="52" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8" />
+  <text x="789" y="387" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#991b1b" text-anchor="middle">
+    Block Action &amp; Return Error
+  </text>
+  <text x="789" y="405" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#b91c1c" text-anchor="middle">
+    (e.g., category still has expenses)
+  </text>
+
+  
+  <line x1="490" y1="428" x2="490" y2="458" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)" />
+  <text x="506" y="449" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#15803d">Yes</text>
+
+  <rect x="245" y="460" width="490" height="54" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8" />
+  <text x="490" y="483" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#14532d" text-anchor="middle">
+    Save to SQLite &amp; Recalculate Totals, Remaining &amp; Savings %
+  </text>
+  <text x="490" y="503" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#166534" text-anchor="middle">
+    Update Planned vs. Actual Progress Bars &amp; Overspend Alerts
+  </text>
+
+  
+  <line x1="490" y1="514" x2="490" y2="544" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)" />
+  <rect x="275" y="546" width="430" height="48" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="1.8" />
+  <text x="490" y="575" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#713f12" text-anchor="middle">
+    Optional: Confirm &amp; Download Monthly Financial PDF
+  </text>
+
+  
+  <line x1="490" y1="594" x2="490" y2="682" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)" />
+  <circle cx="490" cy="698" r="15" fill="none" stroke="#0f172a" stroke-width="2" />
+  <circle cx="490" cy="698" r="9" fill="#0f172a" />
+</svg>

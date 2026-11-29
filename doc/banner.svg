@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Smart Life Planner Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#1e3a8a" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <linearGradient id="accentPill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="16" fill="url(#bgGrad)" />
+  <circle cx="1060" cy="55" r="110" fill="#ffffff" fill-opacity="0.05" />
+  <circle cx="1130" cy="235" r="85" fill="#38bdf8" fill-opacity="0.08" />
+
+  <rect x="64" y="42" width="250" height="32" rx="16" fill="url(#accentPill)" fill-opacity="0.18" stroke="#38bdf8" stroke-width="1.2" />
+  <text x="189" y="63" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#7dd3fc" text-anchor="middle">
+    FLASK · SQLITE · REPORTLAB · PYTEST
+  </text>
+
+  <text x="64" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">
+    Smart Life Planner
+  </text>
+
+  <text x="64" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#cbd5e1">
+    Pakistan Trip Planner &amp; Monthly Budget Manager Web Application
+  </text>
+
+  <rect x="64" y="196" width="225" height="38" rx="8" fill="#ffffff" fill-opacity="0.10" stroke="#94a3b8" stroke-opacity="0.35" />
+  <text x="176" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#f8fafc" text-anchor="middle">
+    Module 1: Trip Planner
+  </text>
+
+  <rect x="305" y="196" width="245" height="38" rx="8" fill="#ffffff" fill-opacity="0.10" stroke="#94a3b8" stroke-opacity="0.35" />
+  <text x="427" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#f8fafc" text-anchor="middle">
+    Module 2: Budget Manager
+  </text>
+
+  <rect x="850" y="92" width="286" height="110" rx="12" fill="#0f172a" fill-opacity="0.55" stroke="#38bdf8" stroke-opacity="0.4" />
+  <text x="872" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94a3b8">
+    AUTHOR / DEVELOPER
+  </text>
+  <text x="872" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">
+    Ali Raza
+  </text>
+  <text x="872" y="184" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#6ee7b7">
+    abidaliraza19@gmail.com
+  </text>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 680" width="1120" height="680" role="img" aria-label="Smart Life Planner Class Diagram">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+  </defs>
+
+  
+  <rect width="1120" height="680" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+
+  
+  <text x="560" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a" text-anchor="middle">
+    UML Class &amp; Constructor Diagram — Smart Life Planner
+  </text>
+
+  
+  <rect x="55" y="75" width="300" height="150" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.8" />
+  <rect x="55" y="75" width="300" height="32" rx="8" fill="#dbeafe" />
+  <text x="205" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a" text-anchor="middle">Destination (models/destination.py)</text>
+  <line x1="55" y1="107" x2="355" y2="107" stroke="#93c5fd" stroke-width="1.2" />
+  <text x="70" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">- name, region, rates, multipliers</text>
+  <line x1="55" y1="142" x2="355" y2="142" stroke="#93c5fd" stroke-width="1.2" />
+  <text x="70" y="163" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">+ __init__(...)</text>
+  <text x="70" y="183" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">+ from_dict(...) [alt constructor]</text>
+
+  
+  <rect x="410" y="75" width="300" height="150" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.8" />
+  <rect x="410" y="75" width="300" height="32" rx="8" fill="#dbeafe" />
+  <text x="560" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a" text-anchor="middle">TripPlan (models/trip.py)</text>
+  <line x1="410" y1="107" x2="710" y2="107" stroke="#93c5fd" stroke-width="1.2" />
+  <text x="425" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">- destination, days, nights, budget</text>
+  <line x1="410" y1="142" x2="710" y2="142" stroke="#93c5fd" stroke-width="1.2" />
+  <text x="425" y="163" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">+ __init__(...)</text>
+  <text x="425" y="183" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">+ summary() / to_dict()</text>
+
+  
+  <rect x="765" y="75" width="300" height="150" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="1.8" />
+  <rect x="765" y="75" width="300" height="32" rx="8" fill="#ccfbf1" />
+  <text x="915" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#115e59" text-anchor="middle">Trip Services (services/)</text>
+  <line x1="765" y1="107" x2="1065" y2="107" stroke="#5eead4" stroke-width="1.2" />
+  <text x="780" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">TripCalculator, FeasibilityChecker</text>
+  <text x="780" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">TripOptimizer, TripPlanner</text>
+  <line x1="765" y1="158" x2="1065" y2="158" stroke="#5eead4" stroke-width="1.2" />
+  <text x="780" y="179" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">+ __init__(...)</text>
+  <text x="780" y="199" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">+ calculate() / optimize() / plan()</text>
+
+  
+  <rect x="55" y="340" width="300" height="155" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="1.8" />
+  <rect x="55" y="340" width="300" height="32" rx="8" fill="#dcfce7" />
+  <text x="205" y="361" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#14532d" text-anchor="middle">Budget (models/budget.py)</text>
+  <line x1="55" y1="372" x2="355" y2="372" stroke="#86efac" stroke-width="1.2" />
+  <text x="70" y="393" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">- month, total_budget, categories</text>
+  <line x1="55" y1="408" x2="355" y2="408" stroke="#86efac" stroke-width="1.2" />
+  <text x="70" y="429" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">+ __init__(...)</text>
+  <text x="70" y="449" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">+ remaining() / savings_pct()</text>
+
+  
+  <rect x="410" y="340" width="300" height="155" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="1.8" />
+  <rect x="410" y="340" width="300" height="32" rx="8" fill="#dcfce7" />
+  <text x="560" y="361" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#14532d" text-anchor="middle">Expense (models/expense.py)</text>
+  <line x1="410" y1="372" x2="710" y2="372" stroke="#86efac" stroke-width="1.2" />
+  <text x="425" y="393" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">- id (UUID), category, amount, date</text>
+  <line x1="410" y1="408" x2="710" y2="408" stroke="#86efac" stroke-width="1.2" />
+  <text x="425" y="429" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">+ __init__(...)</text>
+  <text x="425" y="449" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">+ to_dict() / from_row(...)</text>
+
+  
+  <rect x="765" y="340" width="300" height="155" rx="8" fill="#ffffff" stroke="#ca8a04" stroke-width="1.8" />
+  <rect x="765" y="340" width="300" height="32" rx="8" fill="#fef9c3" />
+  <text x="915" y="361" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#713f12" text-anchor="middle">Budget &amp; PDF (services / pdf)</text>
+  <line x1="765" y1="372" x2="1065" y2="372" stroke="#fde047" stroke-width="1.2" />
+  <text x="780" y="393" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">MonthlyBudgetManager, ReportGenerator</text>
+  <text x="780" y="411" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">pdf/pdf_generator.py</text>
+  <line x1="765" y1="423" x2="1065" y2="423" stroke="#fde047" stroke-width="1.2" />
+  <text x="780" y="444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">+ __init__(...)</text>
+  <text x="780" y="464" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">+ build_trip_pdf() / build_budget_pdf()</text>
+
+  
+  <line x1="355" y1="150" x2="410" y2="150" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)" />
+  <line x1="710" y1="150" x2="765" y2="150" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)" />
+  <line x1="355" y1="415" x2="410" y2="415" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)" />
+  <line x1="710" y1="415" x2="765" y2="415" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)" />
+
+  
+  <rect x="55" y="545" width="1010" height="85" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" />
+  <text x="75" y="573" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e3a8a">
+    Constructor &amp; Initialization Note:
+  </text>
+  <text x="75" y="595" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1e40af">
+    Each class uses __init__ to initialize attributes and dependencies cleanly (supporting default arguments or factory helpers like from_dict/from_row),
+  </text>
+  <text x="75" y="614" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1e40af">
+    keeping trip calculations, budget tracking, database persistence, and PDF report generation separate and easy to maintain.
+  </text>
+</svg>

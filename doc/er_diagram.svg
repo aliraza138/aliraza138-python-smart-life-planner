@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 660" width="1120" height="660" role="img" aria-label="Database Entity Relationship Diagram">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+  </defs>
+
+  
+  <rect width="1120" height="660" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+
+  
+  <text x="560" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a" text-anchor="middle">
+    Database / ER Diagram — SQLite (instance/smart_life_planner.db)
+  </text>
+
+  
+  <rect x="60" y="80" width="280" height="165" rx="8" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8" />
+  <rect x="60" y="80" width="280" height="34" rx="8" fill="#1e3a8a" />
+  <text x="200" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">users</text>
+  <text x="76" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">PK  id (INTEGER)</text>
+  <text x="76" y="157" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      username / email (TEXT, UNIQUE)</text>
+  <text x="76" y="179" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      password_hash (TEXT)</text>
+  <text x="76" y="201" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      created_at (TEXT / TIMESTAMP)</text>
+
+  
+  <rect x="420" y="80" width="290" height="185" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.8" />
+  <rect x="420" y="80" width="290" height="34" rx="8" fill="#0284c7" />
+  <text x="565" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">saved_trips</text>
+  <text x="436" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">PK  id (INTEGER)</text>
+  <text x="436" y="157" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#1e3a8a">FK  user_id -&gt; users.id</text>
+  <text x="436" y="179" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      destination, days, nights, budget</text>
+  <text x="436" y="201" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      travellers, category, prefs</text>
+  <text x="436" y="223" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      total_estimate, status, created_at</text>
+
+  
+  <rect x="790" y="80" width="270" height="165" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="1.8" />
+  <rect x="790" y="80" width="270" height="34" rx="8" fill="#0d9488" />
+  <text x="925" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">destinations (data/destinations.json)</text>
+  <text x="806" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">PK  name / id</text>
+  <text x="806" y="157" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      transport_per_person</text>
+  <text x="806" y="179" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      room_rate, room_capacity</text>
+  <text x="806" y="201" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      food_rate, activities, multipliers</text>
+
+  
+  <rect x="60" y="355" width="280" height="175" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.8" />
+  <rect x="60" y="355" width="280" height="34" rx="8" fill="#15803d" />
+  <text x="200" y="377" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">budgets</text>
+  <text x="76" y="410" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">PK  id (INTEGER)</text>
+  <text x="76" y="432" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#1e3a8a">FK  user_id -&gt; users.id</text>
+  <text x="76" y="454" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      month (TEXT, e.g. YYYY-MM)</text>
+  <text x="76" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      monthly_budget (REAL)</text>
+  <text x="76" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      preset_type, created_at</text>
+
+  
+  <rect x="420" y="355" width="290" height="175" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="1.8" />
+  <rect x="420" y="355" width="290" height="34" rx="8" fill="#16a34a" />
+  <text x="565" y="377" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">budget_categories</text>
+  <text x="436" y="410" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">PK  id (INTEGER)</text>
+  <text x="436" y="432" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#14532d">FK  budget_id -&gt; budgets.id</text>
+  <text x="436" y="454" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      name (TEXT)</text>
+  <text x="436" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      planned_amount (REAL)</text>
+
+  
+  <rect x="790" y="355" width="270" height="175" rx="8" fill="#ffffff" stroke="#ca8a04" stroke-width="1.8" />
+  <rect x="790" y="355" width="270" height="34" rx="8" fill="#ca8a04" />
+  <text x="925" y="377" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">expenses</text>
+  <text x="806" y="410" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">PK  id (TEXT / UUID)</text>
+  <text x="806" y="432" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="713f12">FK  category_id -&gt; budget_categories.id</text>
+  <text x="806" y="454" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      amount (REAL), title/note (TEXT)</text>
+  <text x="806" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">      expense_date (TEXT)</text>
+
+  
+  <line x1="340" y1="155" x2="420" y2="155" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)" />
+  <text x="380" y="147" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">1 : N</text>
+
+  <line x1="200" y1="245" x2="200" y2="355" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)" />
+  <text x="225" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">1 : N</text>
+
+  <line x1="340" y1="435" x2="420" y2="435" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)" />
+  <text x="380" y="427" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">1 : N</text>
+
+  <line x1="710" y1="435" x2="790" y2="435" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)" />
+  <text x="750" y="427" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">1 : N</text>
+
+  
+  <text x="560" y="615" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">
+    Note: Relational tables are stored in SQLite (instance/smart_life_planner.db) with foreign-key scoping; trip cost estimates are loaded from data/destinations.json.
+  </text>
+</svg>
