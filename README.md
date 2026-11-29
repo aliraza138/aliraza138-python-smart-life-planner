@@ -1,4 +1,7 @@
 # Smart Life Planner
+<p align="center">
+  <img src="doc/banner.svg" alt="Smart Life Planner Banner" />
+</p>
 
 A full-stack **Python**, **Flask**, and **SQLite** web engineering application designed to help users plan practical trips across Pakistan and manage monthly household budgets with automated PDF financial report generation.
 
